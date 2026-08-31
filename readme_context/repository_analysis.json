@@ -1,0 +1,57 @@
+{
+  "repository": "target",
+  "generated_at": "2026-08-31T01:15:54.725693",
+  "analysis": {
+    "automatizacion.py": {
+      "python": {
+        "imports": [
+          {
+            "value": "requests",
+            "line": 1
+          },
+          {
+            "value": "json",
+            "line": 2
+          },
+          {
+            "value": "pandas",
+            "line": 3
+          },
+          {
+            "value": "sys",
+            "line": 4
+          },
+          {
+            "value": "bs4",
+            "line": 5
+          },
+          {
+            "value": "shutil",
+            "line": 6
+          },
+          {
+            "value": "datetime",
+            "line": 7
+          },
+          {
+            "value": "os",
+            "line": 8
+          }
+        ],
+        "functions": [
+          {
+            "name": "getURL",
+            "line": 11
+          },
+          {
+            "name": "proceso",
+            "line": 43
+          }
+        ],
+        "classes": [],
+        "routes": [],
+        "env_vars": []
+      }
+    }
+  }
+}
